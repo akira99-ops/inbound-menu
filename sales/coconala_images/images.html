@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<!-- ココナラ出品画像 1220x1240。上下120pxは切れる可能性があるため、文字は y=120〜1120 に収める。
+     書き出し: node tools/render_listing_images.js -->
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#888;font-family:"Hiragino Sans","Noto Sans JP","Noto Sans CJK JP",sans-serif;color:#1d1b18}
+.f{width:1220px;height:1240px;background:#fbf8f3;position:relative;overflow:hidden;margin-bottom:20px;padding:120px 70px}
+.accent{color:#b4441f}.muted{color:#5f5850}
+h1{font-size:76px;line-height:1.25;font-weight:900;letter-spacing:-1px}
+h2{font-size:60px;line-height:1.3;font-weight:900;margin-bottom:36px}
+.phone{border:14px solid #1d1b18;border-radius:48px;overflow:hidden;background:#fff;box-shadow:0 20px 40px rgba(0,0,0,.18)}
+.phone img{display:block;width:100%}
+.pill{display:inline-block;background:#1d1b18;color:#fff;border-radius:999px;padding:10px 28px;font-size:34px;font-weight:700;margin:0 10px 12px 0}
+.pill.a{background:#b4441f}
+.price{font-size:120px;font-weight:900;line-height:1}.price small{font-size:44px}
+ul.big{list-style:none;padding:0}ul.big li{font-size:40px;font-weight:700;padding:14px 0 14px 64px;position:relative}
+ul.big li:before{content:"✓";position:absolute;left:0;top:10px;width:48px;height:48px;border-radius:50%;background:#b4441f;color:#fff;font-size:32px;text-align:center;line-height:48px}
+table{border-collapse:collapse;width:100%;font-size:36px}td,th{padding:22px 18px;border-bottom:3px solid #e6dfd4;text-align:left}
+th{font-size:34px}td.no{color:#8a8178}td.yes{color:#24561c;font-weight:800}
+.step{display:flex;gap:28px;align-items:center;background:#fff;border:3px solid #e6dfd4;border-radius:28px;padding:26px 32px;margin-bottom:22px}
+.step b{flex:none;width:84px;height:84px;border-radius:50%;background:#1d1b18;color:#fff;font-size:44px;display:flex;align-items:center;justify-content:center}
+.step div{font-size:38px;font-weight:700}.step small{display:block;font-size:28px;font-weight:400;color:#5f5850}
+</style></head><body>
+
+<!-- 1: メイン -->
+<div class="f" id="img1">
+  <div style="display:flex;gap:50px;height:100%">
+    <div style="flex:1.15;display:flex;flex-direction:column;justify-content:center">
+      <p style="font-size:38px;font-weight:700" class="accent">飲食店さま向け</p>
+      <h1 style="margin:18px 0 30px">外国人が<br><span class="accent">迷わず注文</span><br>できる<br>QRメニュー</h1>
+      <div><span class="pill">English</span><span class="pill">繁體中文</span><span class="pill">한국어</span></div>
+      <p style="font-size:36px;font-weight:700;margin-top:18px">料理説明・アレルゲン・<br>お通しの説明まで</p>
+      <p style="margin-top:30px"><span class="pill a" style="font-size:38px">見本3品 無料</span></p>
+    </div>
+    <div style="flex:1;display:flex;align-items:center"><div class="phone" style="width:100%"><img src="src/menu_en.png"></div></div>
+  </div>
+</div>
+
+<!-- 2: 翻訳アプリとの違い -->
+<div class="f" id="img2">
+  <h2>翻訳アプリでは<br><span class="accent">伝わらないこと</span>まで</h2>
+  <table>
+    <tr><th></th><th>カメラ翻訳</th><th>このサービス</th></tr>
+    <tr><td>料理名</td><td class="no">直訳のみ</td><td class="yes">何の料理か説明</td></tr>
+    <tr><td>アレルゲン</td><td class="no">なし</td><td class="yes">8品目＋魚・ごま等</td></tr>
+    <tr><td>ベジ・ヴィーガン</td><td class="no">なし</td><td class="yes">マーク表示</td></tr>
+    <tr><td>お通し・ルール</td><td class="no">なし</td><td class="yes">理由まで説明</td></tr>
+    <tr><td>注文方法</td><td class="no">—</td><td class="yes">番号を見せるだけ</td></tr>
+  </table>
+  <p style="font-size:34px;margin-top:40px" class="muted">→ 説明の手間と、お会計の行き違いを減らします</p>
+</div>
+
+<!-- 3: 3言語 -->
+<div class="f" id="img3">
+  <h2 style="text-align:center">お客様のスマホの言語で<span class="accent">自動表示</span></h2>
+  <div style="display:flex;gap:34px;margin-top:10px">
+    <div style="flex:1"><div class="phone" style="border-width:10px;border-radius:36px"><img src="src/menu_en_items.png"></div><p style="text-align:center;font-size:34px;font-weight:800;margin-top:18px">English</p></div>
+    <div style="flex:1"><div class="phone" style="border-width:10px;border-radius:36px"><img src="src/menu_zh_items.png"></div><p style="text-align:center;font-size:34px;font-weight:800;margin-top:18px">繁體中文</p></div>
+    <div style="flex:1"><div class="phone" style="border-width:10px;border-radius:36px"><img src="src/menu_ko_items.png"></div><p style="text-align:center;font-size:34px;font-weight:800;margin-top:18px">한국어</p></div>
+  </div>
+  <p style="font-size:32px;margin-top:22px;text-align:center" class="muted">アプリ不要・QRを読み取るだけ（画面はデモ用の架空店舗です）</p>
+</div>
+
+<!-- 4: できること -->
+<div class="f" id="img4">
+  <h2>おまかせで<br>ここまで作ります</h2>
+  <ul class="big">
+    <li>スマホ用Webメニュー（4言語切替）</li>
+    <li>テーブル・入口に貼るQRポスター（A5）</li>
+    <li>アレルゲン・ベジ・生卵などの表示</li>
+    <li>お通し・ワンドリンク制などのご案内</li>
+    <li>番号を見せるだけの注文方法</li>
+    <li>修正2回まで無料</li>
+  </ul>
+</div>
+
+<!-- 5: 流れと料金 -->
+<div class="f" id="img5">
+  <h2 style="margin-bottom:28px">ご依頼の流れ</h2>
+  <div class="step"><b>1</b><div>メニューの写真を送る<small>今の日本語メニューを撮影するだけ</small></div></div>
+  <div class="step"><b>2</b><div>無料見本（3品）を確認<small>仕上がりを見てからご購入</small></div></div>
+  <div class="step"><b>3</b><div>原材料のかんたん質問票<small>アレルゲン表示のため</small></div></div>
+  <div class="step"><b>4</b><div>5営業日で納品<small>メニューURL・QR・掲示用データ</small></div></div>
+  <p style="margin-top:26px" class="price">19,800<small>円〜（30品まで）</small></p>
+</div>
+</body></html>

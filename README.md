@@ -19,7 +19,9 @@
 | tools/score_ideas.py | アイデア評価表の生成 |
 | samples/ | デモ用メニューデータ（架空店舗） |
 | site/ | LP・法務ページ |
-| sales/ | ココナラ出品原稿・営業テンプレート |
+| sales/ | ココナラ出品原稿・出品画像・トークルーム定型文・営業テンプレート |
+| tools/render_listing_images.js | 出品画像（1220×1240）の書き出し |
+| tools/package_delivery.js | 納品ZIP（HTML・QR・ポスターPDF）の作成 |
 | ops/ | ヒアリングシート |
 
 ## 使い方
