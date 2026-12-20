@@ -1,0 +1,144 @@
+{
+  "_note": "架空の店舗によるデモ用データ。実在の店舗とは関係ありません。",
+  "slug": "izakaya-demo",
+  "name": { "ja": "居酒屋 ひなた（デモ）", "en": "Izakaya Hinata (Demo)", "zh": "居酒屋 日向（示範）", "ko": "이자카야 히나타 (데모)" },
+  "tagline": {
+    "ja": "炭火焼きと地酒の小さな居酒屋",
+    "en": "A small izakaya for charcoal-grilled skewers and local sake",
+    "zh": "炭火燒烤與在地清酒的小居酒屋",
+    "ko": "숯불구이와 지역 사케의 작은 이자카야"
+  },
+  "currency_note": {
+    "ja": "価格はすべて税込です。",
+    "en": "All prices include tax.",
+    "zh": "所有價格均已含稅。",
+    "ko": "모든 가격은 세금 포함입니다."
+  },
+  "house_rules": [
+    {
+      "ja": "お通し（小鉢）がお一人様 400円かかります。注文しなくても自動で出てきます。",
+      "en": "A small appetizer (otōshi) is served automatically and costs ¥400 per person. It is a seating charge common at izakaya.",
+      "zh": "每位會自動提供一份小菜（お通し），收費 ¥400，這是居酒屋常見的座位費。",
+      "ko": "기본 안주(오토시)가 자동으로 제공되며 1인당 ¥400입니다. 이자카야에서 일반적인 자릿세입니다."
+    },
+    {
+      "ja": "お一人様ワンドリンク以上のご注文をお願いします。",
+      "en": "Please order at least one drink per person.",
+      "zh": "每位請至少點一杯飲料。",
+      "ko": "1인당 음료 1잔 이상 주문 부탁드립니다."
+    },
+    {
+      "ja": "お会計は席で。現金・クレジットカード・交通系IC可。",
+      "en": "Pay at your table. Cash, credit cards and IC transit cards (Suica etc.) accepted.",
+      "zh": "請在座位結帳。可使用現金、信用卡及交通IC卡（Suica等）。",
+      "ko": "자리에서 계산합니다. 현금, 신용카드, 교통 IC카드(Suica 등) 가능."
+    }
+  ],
+  "how_to_order": {
+    "ja": "店員に番号を見せてください。",
+    "en": "Just show the item number to the staff.",
+    "zh": "請將編號出示給店員即可。",
+    "ko": "직원에게 번호를 보여주세요."
+  },
+  "sections": [
+    {
+      "title": { "ja": "焼き鳥", "en": "Yakitori (grilled chicken skewers)", "zh": "串燒雞肉", "ko": "야키토리 (닭꼬치)" },
+      "items": [
+        {
+          "no": "1", "price": 220,
+          "name": { "ja": "ねぎま（塩・タレ）", "en": "Negima", "zh": "蔥段雞肉串", "ko": "네기마" },
+          "desc": {
+            "ja": "鶏もも肉と長ねぎを交互に刺した定番。塩かタレを選べます。",
+            "en": "Chicken thigh and leek on a skewer. Choose salt or sweet soy glaze (tare).",
+            "zh": "雞腿肉與大蔥交錯串起。可選鹽味或甜醬油（tare）。",
+            "ko": "닭다리살과 대파를 번갈아 꽂은 꼬치. 소금 또는 달콤한 간장 소스(타레) 선택."
+          },
+          "allergens": ["wheat", "soy"], "tags": ["popular"]
+        },
+        {
+          "no": "2", "price": 200,
+          "name": { "ja": "つくね（卵黄付き +100円）", "en": "Tsukune (chicken meatball)", "zh": "雞肉丸串", "ko": "쓰쿠네 (닭고기 완자)" },
+          "desc": {
+            "ja": "軟骨入りの鶏つみれ。卵黄をつけて。",
+            "en": "Minced chicken with crunchy cartilage. Dip in raw egg yolk (+¥100).",
+            "zh": "加入軟骨的雞肉丸，可沾生蛋黃（+¥100）。",
+            "ko": "오돌뼈가 들어간 닭고기 완자. 날달걀 노른자에 찍어 드세요 (+¥100)."
+          },
+          "allergens": ["egg", "wheat", "soy"], "tags": ["raw-egg"]
+        },
+        {
+          "no": "3", "price": 180,
+          "name": { "ja": "しいたけ", "en": "Shiitake mushroom", "zh": "香菇串", "ko": "표고버섯" },
+          "desc": {
+            "ja": "肉厚しいたけの塩焼き。",
+            "en": "Thick shiitake grilled with salt. Meat-free skewer (shared grill).",
+            "zh": "厚切香菇鹽烤。無肉串（共用烤架）。",
+            "ko": "두툼한 표고버섯 소금구이. 고기 없는 꼬치 (같은 그릴 사용)."
+          },
+          "allergens": [], "tags": ["vegetarian"]
+        }
+      ]
+    },
+    {
+      "title": { "ja": "一品料理", "en": "Small plates", "zh": "單點料理", "ko": "단품 요리" },
+      "items": [
+        {
+          "no": "10", "price": 480,
+          "name": { "ja": "だし巻き玉子", "en": "Dashimaki tamago", "zh": "高湯玉子燒", "ko": "다시마키 타마고" },
+          "desc": {
+            "ja": "かつおだしを効かせたふわふわ卵焼き。",
+            "en": "Fluffy rolled omelet made with bonito broth. Contains fish stock.",
+            "zh": "加入鰹魚高湯的鬆軟玉子燒。含魚高湯。",
+            "ko": "가쓰오 육수를 넣은 폭신한 계란말이. 생선 육수 포함."
+          },
+          "allergens": ["egg", "soy", "fish"], "tags": ["popular"]
+        },
+        {
+          "no": "11", "price": 380,
+          "name": { "ja": "枝豆", "en": "Edamame", "zh": "毛豆", "ko": "에다마메 (풋콩)" },
+          "desc": {
+            "ja": "塩ゆでの枝豆。",
+            "en": "Salted boiled young soybeans.",
+            "zh": "鹽水煮毛豆。",
+            "ko": "소금에 삶은 풋콩."
+          },
+          "allergens": ["soy"], "tags": ["vegan"]
+        }
+      ]
+    },
+    {
+      "title": { "ja": "お飲み物", "en": "Drinks", "zh": "飲品", "ko": "음료" },
+      "items": [
+        {
+          "no": "30", "price": 550,
+          "name": { "ja": "生ビール（中）", "en": "Draft beer (medium)", "zh": "生啤酒（中）", "ko": "생맥주 (중)" },
+          "desc": { "ja": "", "en": "", "zh": "", "ko": "" },
+          "allergens": ["wheat"], "tags": ["alcohol"]
+        },
+        {
+          "no": "31", "price": 700,
+          "name": { "ja": "地酒（一合）", "en": "Local sake (180 ml)", "zh": "在地清酒（180ml）", "ko": "지역 사케 (180ml)" },
+          "desc": {
+            "ja": "本日の地酒はスタッフへ。",
+            "en": "Ask staff for today's local sake. Served cold or warm.",
+            "zh": "今日清酒請詢問店員，可冷飲或溫飲。",
+            "ko": "오늘의 사케는 직원에게 문의하세요. 차갑게 또는 따뜻하게."
+          },
+          "allergens": [], "tags": ["alcohol"]
+        },
+        {
+          "no": "32", "price": 300,
+          "name": { "ja": "ウーロン茶", "en": "Oolong tea (soft drink)", "zh": "烏龍茶", "ko": "우롱차" },
+          "desc": { "ja": "", "en": "Non-alcoholic.", "zh": "無酒精。", "ko": "무알코올." },
+          "allergens": [], "tags": []
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "ja": "アレルギー情報は参考です。調理場では共通の器具を使用しています。重度のアレルギーの方はスタッフにお知らせください。",
+    "en": "Allergen info is for reference. Our kitchen shares equipment. If you have a severe allergy, please tell the staff.",
+    "zh": "過敏原資訊僅供參考。廚房共用器具，若有嚴重過敏請告知店員。",
+    "ko": "알레르기 정보는 참고용입니다. 주방 기구를 공용으로 사용합니다. 심한 알레르기가 있으면 직원에게 알려주세요."
+  }
+}
