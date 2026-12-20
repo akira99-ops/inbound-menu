@@ -27,7 +27,15 @@
 npm install
 node tools/build_menu.js samples/izakaya-demo.json --base-url https://<公開先>/menus
 # → dist/izakaya-demo/{index.html, qr.png, poster.html}
+
+# 公開用サイト一式（LP＋法務ページ＋全メニュー）を _site/ に作る
+./tools/build_site.sh
 ```
+
+## 公開
+`main` へのpushで `.github/workflows/pages.yml` がGitHub Pagesにデプロイする（リポジトリがPublicで、Settings → Pages → Source が「GitHub Actions」の場合のみ実行）。
+- LP: https://akira99-ops.github.io/inbound-menu/
+- デモ: https://akira99-ops.github.io/inbound-menu/menus/izakaya-demo/
 
 ## 納品フロー
 1. 顧客からメニューの写真とヒアリングシート（ops/intake_form.md）を受け取る
